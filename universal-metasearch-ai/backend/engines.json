@@ -1,0 +1,28 @@
+{
+  "web": [
+    {
+      "name": "Google",
+      "url_template": "https://www.google.com/search?q={query}",
+      "enabled": true
+    },
+    {
+      "name": "DuckDuckGo",
+      "url_template": "https://duckduckgo.com/?q={query}",
+      "enabled": true
+    }
+  ],
+  "social": [
+    {
+      "name": "Twitter",
+      "url_template": "https://twitter.com/search?q={query}",
+      "enabled": true
+    }
+  ],
+  "phone": [
+    {
+        "name": "Truecaller",
+        "url_template": "https://www.truecaller.com/search/in/{query}",
+        "enabled": true
+    }
+  ]
+}

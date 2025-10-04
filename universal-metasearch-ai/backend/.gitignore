@@ -1,0 +1,8 @@
+# Python
+venv/
+deps/
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-journal
